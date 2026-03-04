@@ -1,0 +1,11 @@
+{
+	"name": "pkg1",
+	"imports": {
+		"#pkg2/*": "pkg2/*",
+		"#pkg1/*": "pkg1/*",
+		"#pkg3/*": "./*",
+		"#pkg4/*": "../pkg2/*",
+		"#p1/*": "pkg1/src/*"
+	},
+	"type": "module"
+}

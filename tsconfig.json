@@ -1,0 +1,22 @@
+{
+	"compilerOptions": {
+		"noEmit": true,
+		"skipLibCheck": true,
+		"target": "esnext",
+		"allowJs": true,
+		"isolatedModules": true,
+		"esModuleInterop": true,
+		"preserveSymlinks": true,
+		"moduleResolution": "nodenext",
+		"downlevelIteration": true,
+		"strictNullChecks": true,
+		"experimentalDecorators": true,
+		"allowImportingTsExtensions": true,
+		"outDir": "/tmp/",
+		"module": "nodenext",
+		"noErrorTruncation": true,
+		"resolveJsonModule": true,
+		"resolvePackageJsonImports": true,
+		"paths": null
+	}
+}
